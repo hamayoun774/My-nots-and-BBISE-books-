@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamayoun Kakar  - BBISE Quetta | 1st Year 2nd Year NMDCAT</title>
+<title>Hamayoun Kakar - BBISE Quetta | 1st Year 2nd Year NMDCAT</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#eef2ff;color:#111}
@@ -96,17 +96,10 @@ let n=document.getElementById('name').value;
 let p=document.getElementById('phone').value;
 if(n.length<3){alert('Please enter your name');return}
 if(p.length<10){alert('Please enter correct WhatsApp number');return}
-localStorage.setItem('hn_login','yes');
-localStorage.setItem('hn_name',n);
 showNotes(n);
 }
 function logout(){
-localStorage.removeItem('hn_login');
-localStorage.removeItem('hn_name');
 location.reload();
-}
-if(localStorage.getItem('hn_login')==='yes'){
-showNotes(localStorage.getItem('hn_name'));
 }
 </script>
 </body>
