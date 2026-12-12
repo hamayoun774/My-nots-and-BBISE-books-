@@ -3,41 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamayoun Kakar - BBISE Quetta | 1st Year 2nd Year NMDCAT</title>
+<title>Hamayoun Kakar - BBISE Quetta</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#eef2ff;color:#111}
 .top{background:linear-gradient(135deg,#0f2a6b,#1e40af 45%,#059669);color:white;text-align:center;padding:50px 20px 90px}
-.top img{width:150px;height:150px;border-radius:50%;border:6px solid #facc15;object-fit:cover;background:white;box-shadow:0 15px 30px rgba(0,0,0,.4)}
+.top img{width:150px;height:150px;border-radius:50%;border:6px solid #facc15;object-fit:cover;background:white}
 .top h1{font-size:38px;margin-top:16px}
 .top h1 span{color:#facc15}
-.top p{opacity:.95;font-size:17px;margin-top:8px}
 .badge{background:#facc15;color:#111;display:inline-block;padding:10px 24px;border-radius:30px;font-weight:900;font-size:15px;margin-top:18px}
-.badge2{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);display:inline-block;padding:8px 18px;border-radius:25px;font-size:14px;margin-top:12px}
 .main{max-width:650px;margin:-55px auto 25px;padding:0 16px}
 .cardbox{background:white;border-radius:28px;padding:30px;box-shadow:0 20px 45px rgba(0,0,0,.14)}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:24px}
-.card{background:linear-gradient(180deg,#eef2ff,#fff);border:1.5px solid #e0e7ff;padding:22px 8px;border-radius:20px;text-align:center}
+.card{background:#eef2ff;border:1.5px solid #e0e7ff;padding:22px 8px;border-radius:20px;text-align:center}
 .card b{font-size:26px;color:#1e40af}
-.card span{font-size:14px;color:#555;display:block;margin-top:6px}
-.card small{font-size:12px;background:#dcfce7;color:#166534;padding:4px 10px;border-radius:12px;display:inline-block;margin-top:8px;font-weight:700}
 h2{font-size:26px;text-align:center}
 .sub{text-align:center;color:#777;font-size:15px;margin:8px 0 18px}
-input{width:100%;padding:17px 18px;border:2px solid #e5e7eb;border-radius:16px;margin-bottom:14px;font-size:17px;outline:none;background:#f9fafb}
-input:focus{border-color:#2563eb;background:white}
-.btn{width:100%;padding:18px;border:none;border-radius:16px;font-size:18px;font-weight:800;cursor:pointer}
-.btn-blue{background:linear-gradient(90deg,#2563eb,#1d4ed8);color:white}
-.note{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:18px;padding:18px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.note b{font-size:18px}
-.note small{color:#64748b;font-size:14px}
-.dl{background:#2563eb;color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-size:15px;font-weight:800}
-.wa{display:flex;justify-content:center;gap:10px;background:#22c55e;color:white;text-decoration:none;padding:18px;border-radius:16px;font-weight:900;margin-top:20px;font-size:18px}
-.call{display:flex;justify-content:center;gap:10px;margin-top:12px;background:#fff7ed;border:1.5px solid #fed7aa;color:#9a3412;text-decoration:none;padding:16px;border-radius:16px;font-weight:800;font-size:17px}
-.contact-box{background:#f0fdf4;border:1.5px solid #bbf7d0;border-radius:18px;padding:16px;text-align:center;margin-top:18px}
-.contact-box b{color:#166534;font-size:17px}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.feat{background:#f0fdf4;border:1px solid #bbf7d0;padding:14px;border-radius:16px;text-align:center;font-size:15px;font-weight:700;color:#166534}
-.footer{text-align:center;color:#94a3b8;font-size:14px;padding:12px 15px 30px;line-height:1.7}
+input{width:100%;padding:17px 18px;border:2px solid #e5e7eb;border-radius:16px;margin-bottom:14px;font-size:17px;background:#f9fafb}
+.btn{width:100%;padding:18px;border:none;border-radius:16px;font-size:18px;font-weight:800;cursor:pointer;background:#2563eb;color:white}
+.note{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:18px;padding:18px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.dl{background:#2563eb;color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:800}
+.wa{display:flex;justify-content:center;background:#22c55e;color:white;text-decoration:none;padding:18px;border-radius:16px;font-weight:900;margin-top:20px}
+.footer{text-align:center;color:#94a3b8;font-size:14px;padding:12px 15px 30px}
 .hidden{display:none}
 .logout{background:#fee2e2;color:#991b1b;border:none;padding:10px 20px;border-radius:12px;font-weight:700;cursor:pointer;margin:10px auto;display:block}
-.ads-box{background:#fff;border:2px solid #facc15;border-radius
+.ads-box{background:#fff;border:2px solid #facc15;border-radius:18px;padding:14px;text-align:center;margin-top:18px;overflow:hidden}
+.moving-ad{display:flex;gap:12px;width:max-content;animation:moveAd 6s ease-in-out infinite;margin-top:10px}
+.moving-ad img{width:300px;height:420px;object-fit:cover;border-radius:14px}
+@keyframes moveAd{0%{transform:translateX(0)}50%{transform:translateX(-160px)}100%{transform:translateX(0)}}
+.ads-btn{background:#22c55e;color:white;padding:12px 22px;border-radius:12px;display:inline-block;margin-top:12px;font-weight:800;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="top">
+<img src="file_00000000814c8208b3e30a44cad69286.png" alt="Hamayoun Kakar">
+<h1>Hamayoun <span>Kakar</span></h1>
+<p>BBISE Quetta • 1st Year - 2nd Year - NMDCAT</p>
+<div class="badge">⭐ 100% FREE NOTES ⭐</div>
+</div>
+<div class="main">
+<div class="cardbox">
+<div class="grid">
+<div class="card"><b>1st Year</b><br>Class 11</div>
+<div class="card"><b>2nd Year</b><br>Class 12</div>
+<div class="card"><b>NMDCAT</b><br>Entry Test</div>
+</div>
+<div id="loginBox">
+<h2>🔐 Login / Signup</h2>
+<p class="sub">Login to unlock all free notes</p>
+<input id="name" placeholder="👤 Enter Your Name">
+<input id="phone" placeholder="📱 Enter WhatsApp Number">
+<button class="btn" onclick="login()">Login & View Notes →</button>
+</div>
+<div id="notesBox" class="hidden">
+<h2>📚 Your Notes</h2>
+<p class="sub" id="welcomeText">Download Free PDF Notes</p>
+<div class="note"><div><b>📘 NMDCAT English</b><br><small>Complete Notes • PDF • Free</small></div><a class="dl" href="mdecat-english.pdf" download>Download ⬇️</a></div>
+<div class="note"><div><b>📗 1st Year Notes</b><br><small>Coming Soon</small></div><span>Soon</span></div>
+<div class="note"><div><b>📕 2nd Year Notes</b><br><small>Coming Soon</small></div><span>Soon</span></div>
+<a class="wa" href="https://wa.me/923330128530" target="_blank">💬 WhatsApp: 0333 0128530</a>
+<button class="logout" onclick="logout()">Logout</button>
+</div>
+</div>
+<div class="ads-box">
+<small>ADVERTISEMENT • HOME TUTOR</small>
+<div class="moving-ad">
+<img src="home-tutor.jpg" alt="Home Tutor">
+<img src="home-tutor.jpg" alt="Home Tutor">
+<img src="home-tutor.jpg" alt="Home Tutor">
+</div>
+<a class="ads-btn" href="https://wa.me/923188031124">📞 Home Tutor: 0318 8031124</a>
+</div>
+</div>
+<p class="footer"><b>Hamayoun Kakar Notes © 2026</b><br>Quetta, Balochistan</p>
+<script>
+function showNotes(name){
+document.getElementById('loginBox').classList.add('hidden');
+document.getElementById('notesBox').classList.remove('hidden');
+if(name){document.getElementById('welcomeText').innerText='Welcome '+name+'! Download Free PDF Notes';}
+}
+function login(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+if(n.length<3){alert('Please enter your name');return}
+if(p.length<10){alert('Please enter correct WhatsApp number');return}
+showNotes(n);
+}
+function logout(){location.reload();}
+</script>
+</body>
+</html>
