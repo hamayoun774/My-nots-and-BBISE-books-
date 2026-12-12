@@ -1,118 +1,299 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamayoun Kakar - BBISE Quetta</title>
+<title>Hamayoun Kakar Notes</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:linear-gradient(180deg,#dbeafe 0%,#eff6ff 30%,#dcfce7 70%,#fef9c3 100%);color:#111;min-height:100vh}
-body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(circle at 10% 20%, rgba(37,99,235,0.12) 0, transparent 30%),radial-gradient(circle at 90% 60%, rgba(34,197,94,0.12) 0, transparent 30%),radial-gradient(circle at 50% 90%, rgba(250,204,21,0.15) 0, transparent 30%);pointer-events:none;z-index:-1}
-.top{background-image:url('IMG_20261212_152625.jpg');background-size:cover;background-position:center;color:white;text-align:center;padding:35px 16px 35px;position:relative}
-.top::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(15,42,107,0.60)}
-.top img,.top h1,.top p,.top .badge{position:relative;z-index:2}
-.top img{width:140px;height:140px;border-radius:50%;border:5px solid #facc15;object-fit:cover;background:white;box-shadow:0 10px 25px rgba(0,0,0,.4)}
-.top h1{font-size:34px;margin-top:12px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:linear-gradient(180deg,#dbeafe,#eff6ff,#dcfce7,#fef9c3);color:#111;min-height:100vh}
+.top{background:linear-gradient(135deg,#123b80,#2563eb,#16a34a);color:white;text-align:center;padding:30px 15px}
+.top img{width:120px;height:120px;border-radius:50%;border:4px solid #facc15;object-fit:cover}
+.top h1{font-size:32px;margin:12px}
 .top h1 span{color:#facc15}
 .top p{font-size:14px}
-.badge{background:#facc15;color:#111;display:inline-block;padding:9px 22px;border-radius:30px;font-weight:900;font-size:14px;margin-top:14px;box-shadow:0 5px 15px rgba(0,0,0,.3)}
-.main{max-width:650px;margin:16px auto 25px;padding:0 14px;position:relative;z-index:1}
-.cardbox{background:rgba(255,255,255,0.92);border-radius:22px;padding:22px 18px;box-shadow:0 15px 35px rgba(0,0,0,.15);border:1px solid #fff}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:22px}
-.card{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:1.5px solid #bfdbfe;padding:16px 5px;border-radius:16px;text-align:center;font-size:14px}
-.card b{font-size:20px;color:#1e40af;display:block}
-h2{font-size:24px;text-align:center}
+.badge{background:#facc15;color:#111;padding:9px 20px;border-radius:30px;display:inline-block;margin-top:14px;font-weight:bold}
+.main{max-width:650px;margin:18px auto;padding:0 14px}
+.cardbox{background:white;border-radius:20px;padding:20px;box-shadow:0 10px 30px #0002}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:22px}
+.card{background:#eff6ff;border:1px solid #bfdbfe;padding:15px 5px;border-radius:13px;text-align:center;font-size:13px}
+.card b{display:block;font-size:17px;color:#1e40af;margin-bottom:5px}
+h2{text-align:center;font-size:23px;margin:12px 0}
 .sub{text-align:center;color:#777;font-size:14px;margin:8px 0 16px}
-input{width:100%;padding:15px 16px;border:2px solid #e5e7eb;border-radius:14px;margin-bottom:12px;font-size:16px;background:#f9fafb}
-.btn{width:100%;padding:16px;border:none;border-radius:14px;font-size:17px;font-weight:800;cursor:pointer;background:linear-gradient(90deg,#2563eb,#1d4ed8);color:white;box-shadow:0 8px 20px rgba(37,99,235,.35)}
-.note{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:16px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.dl{background:#2563eb;color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:800;white-space:nowrap}
-.wa{display:flex;justify-content:center;background:linear-gradient(90deg,#22c55e,#16a34a);color:white;text-decoration:none;padding:16px;border-radius:14px;font-weight:900;margin-top:18px}
-.footer{text-align:center;color:#475569;font-size:13px;padding:10px 15px 28px;font-weight:600}
-.hidden{display:none}
-.logout{background:#fee2e2;color:#991b1b;border:none;padding:10px 20px;border-radius:12px;font-weight:700;cursor:pointer;margin:10px auto;display:block}
-.ads-box{background:rgba(255,255,255,0.95);border:2px solid #facc15;border-radius:18px;padding:14px;text-align:center;margin-top:16px;box-shadow:0 10px 25px rgba(0,0,0,.12)}
-.ads-box img{width:100%;max-width:420px;height:auto;object-fit:contain;border-radius:14px;display:block;margin:10px auto}
-.ads-btn{background:#22c55e;color:white;padding:12px 20px;border-radius:12px;display:inline-block;margin-top:10px;font-weight:800;text-decoration:none;font-size:15px}
-.choice-box{background:#f0fdf4;border:2px solid #22c55e;border-radius:18px;padding:20px;text-align:center;margin-bottom:10px}
-.join-btn{background:#22c55e;color:white;border:none;width:100%;padding:15px;border-radius:12px;font-size:16px;font-weight:900;cursor:pointer;margin-top:12px}
-.notes-btn{background:#2563eb;color:white;border:none;width:100%;padding:15px;border-radius:12px;font-size:16px;font-weight:900;cursor:pointer;margin-top:10px}
-.not-btn{background:#fff;border:2px solid #e5e7eb;color:#555;width:100%;padding:15px;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;margin-top:10px}
+input{width:100%;padding:14px;border:2px solid #ddd;border-radius:12px;margin-bottom:12px;font-size:15px}
+button{cursor:pointer}
+.btn{width:100%;padding:15px;background:#2563eb;color:white;border:0;border-radius:12px;font-weight:bold;font-size:16px;margin:5px 0}
+.green{background:#16a34a}
+.gray{background:#64748b}
+.note{background:#f8fafc;border:1px solid #ddd;border-radius:13px;padding:15px;margin:12px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dl{background:#2563eb;color:white;text-decoration:none;padding:10px;border-radius:9px;white-space:nowrap}
+.wa{display:block;text-align:center;background:#16a34a;color:white;text-decoration:none;padding:15px;border-radius:12px;margin-top:15px;font-weight:bold}
+.hidden{display:none!important}
+.logout{background:#fee2e2;color:#991b1b;padding:12px;border:0;border-radius:10px;margin:15px auto;display:block}
+.ads-box{background:white;padding:15px;border:2px solid #facc15;border-radius:15px;text-align:center;margin-top:15px}
+.ads-box img{width:100%;max-width:400px;margin:12px auto;display:block;border-radius:12px}
+.ads-btn{display:inline-block;background:#16a34a;color:white;padding:12px;border-radius:10px;text-decoration:none}
+.footer{text-align:center;padding:20px;color:#475569;font-size:13px}
+.status{text-align:center;font-size:13px;color:#64748b;margin:10px}
 </style>
 </head>
+
 <body>
+
 <div class="top">
-<img src="file_00000000814c8208b3e30a44cad69286.png" alt="Hamayoun Kakar">
+<img src="profile.png" alt="Hamayoun Kakar">
 <h1>Hamayoun <span>Kakar</span></h1>
 <p>BBISE Quetta • 1st Year - 2nd Year - NMDCAT</p>
 <div class="badge">⭐ 100% FREE NOTES ⭐</div>
 </div>
+
 <div class="main">
 <div class="cardbox">
+
 <div class="grid">
 <div class="card"><b>1st Year</b>Class 11</div>
 <div class="card"><b>2nd Year</b>Class 12</div>
 <div class="card"><b>NMDCAT</b>Entry Test</div>
 </div>
+
+<!-- LOGIN -->
 <div id="loginBox">
 <h2>🔐 Login / Signup</h2>
-<p class="sub">Login to unlock all free notes</p>
-<input id="name" placeholder="👤 Enter Your Name">
-<input id="phone" placeholder="📱 Enter WhatsApp Number">
-<button class="btn" onclick="login()">Login & View Notes →</button>
+<p class="sub">Login to unlock free notes</p>
+
+<div id="emailPanel">
+<input id="name" placeholder="👤 Your Name">
+<input id="email" type="email" placeholder="📧 Email Address">
+<input id="password" type="password" placeholder="🔒 Password">
+<button class="btn" id="signupBtn">Create Account</button>
+<button class="btn green" id="loginBtn">Login</button>
+<button class="btn gray" id="forgotBtn">Forgot Password?</button>
 </div>
-<div id="choiceBox" class="hidden">
-<div class="choice-box">
-<h2>👥 WhatsApp Channel Join Karein?</h2>
-<p class="sub" id="choiceText">Daily Notes ke liye Channel Join karein?</p>
-<button class="join-btn" onclick="joinGroup()">✅ JOIN CHANNEL</button>
-<button class="notes-btn" onclick="notInterested()">📚 VIEW NOTES</button>
-<button class="not-btn" onclick="notInterested()">❌ Not Interested</button>
+
+<hr style="margin:18px 0">
+
+<h3 style="text-align:center;margin-bottom:12px">📱 Phone OTP Login</h3>
+<input id="phone" type="tel" placeholder="+923001234567">
+<div id="recaptcha-container"></div>
+<button class="btn green" id="sendOtpBtn">Send OTP</button>
+<input id="otp" placeholder="Enter OTP">
+<button class="btn" id="verifyOtpBtn">Verify OTP & Login</button>
+
+<p class="status" id="authMessage"></p>
 </div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="dashboard" class="hidden">
+<h2>🎓 Student Dashboard</h2>
+<p class="sub" id="welcome"></p>
+
+<h2>📚 Your Free Notes</h2>
+
+<div class="note">
+<div><b>📘 NMDCAT English</b><br>
+<small>Complete Notes • PDF • Free</small></div>
+<a class="dl" href="mdecat-english.pdf" download>Download ⬇️</a>
 </div>
-<div id="notesBox" class="hidden">
-<h2>📚 Your Notes</h2>
-<p class="sub" id="welcomeText">Download Free PDF Notes</p>
-<div class="note"><div><b>📘 NMDCAT English</b><br><small>Complete Notes • PDF • Free</small></div><a class="dl" href="mdecat-english.pdf" download>Download ⬇️</a></div>
-<div class="note"><div><b>📗 1st Year Notes</b><br><small>Coming Soon</small></div><span>Soon</span></div>
-<div class="note"><div><b>📕 2nd Year Notes</b><br><small>Coming Soon</small></div><span>Soon</span></div>
-<a class="wa" href="https://wa.me/923330128530" target="_blank">💬 WhatsApp: 0333 0128530</a>
-<button class="logout" onclick="logout()">Logout</button>
+
+<div class="note">
+<div><b>📗 1st Year Notes</b><br>
+<small>Coming Soon</small></div>
+<span>Soon</span>
 </div>
+
+<div class="note">
+<div><b>📕 2nd Year Notes</b><br>
+<small>Coming Soon</small></div>
+<span>Soon</span>
 </div>
+
+<a class="wa" href="https://wa.me/923330128530" target="_blank">
+💬 WhatsApp: 0333 0128530
+</a>
+
+<button class="logout" id="logoutBtn">Logout</button>
+</div>
+
+</div>
+
 <div class="ads-box">
 <small>ADVERTISEMENT • HOME TUTOR</small>
-<img src="IMG_20261203_224315.png" alt="Home Tutor">
-<a class="ads-btn" href="https://wa.me/923188031124">📞 Home Tutor: 0318 8031124</a>
+<img src="tutor.png" alt="Home Tutor">
+<a class="ads-btn" href="https://wa.me/923188031124">
+📞 Home Tutor: 0318 8031124
+</a>
 </div>
 </div>
-<p class="footer"><b>Hamayoun Kakar Notes © 2026</b><br>Quetta, Balochistan</p>
-<script>
-let userName=""; let userPhone="";
-function login(){
-let n=document.getElementById('name').value;
-let p=document.getElementById('phone').value;
-if(n.length<3){alert('Please enter your name');return}
-if(p.length<10){alert('Please enter correct WhatsApp number');return}
-userName=n; userPhone=p;
-document.getElementById('loginBox').classList.add('hidden');
-document.getElementById('choiceBox').classList.remove('hidden');
-document.getElementById('choiceText').innerText='Welcome '+n+'! Daily Notes ke liye Channel Join karein?';
+
+<div class="footer">
+<b>Hamayoun Kakar Notes © 2026</b><br>
+Quetta, Balochistan
+</div>
+
+<script type="module">
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+
+import {
+getAuth,
+createUserWithEmailAndPassword,
+signInWithEmailAndPassword,
+sendPasswordResetEmail,
+signOut,
+onAuthStateChanged,
+RecaptchaVerifier,
+signInWithPhoneNumber
+} from
+"https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+
+import {
+getFirestore,
+doc,
+setDoc,
+getDoc,
+serverTimestamp
+} from
+"https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+/* REPLACE WITH YOUR FIREBASE CONFIG */
+const firebaseConfig = {
+apiKey: "YOUR_API_KEY",
+authDomain: "YOUR_PROJECT.firebaseapp.com",
+projectId: "YOUR_PROJECT_ID",
+storageBucket: "YOUR_STORAGE_BUCKET",
+messagingSenderId: "YOUR_SENDER_ID",
+appId: "YOUR_APP_ID"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const $ = id => document.getElementById(id);
+const message = text => $("authMessage").textContent = text;
+
+function showDashboard(user){
+$("loginBox").classList.add("hidden");
+$("dashboard").classList.remove("hidden");
+$("welcome").textContent =
+"Welcome " + (user.displayName || user.email || user.phoneNumber || "Student");
 }
-function joinGroup(){
-let msg="New Student JOIN Channel:%0AName: "+encodeURIComponent(userName)+"%0AWhatsApp: "+encodeURIComponent(userPhone);
-window.open("https://wa.me/923330128530?text="+msg,"_blank");
-setTimeout(function(){ window.open("https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28","_blank"); },800);
-document.getElementById('choiceBox').classList.add('hidden');
-document.getElementById('notesBox').classList.remove('hidden');
-document.getElementById('welcomeText').innerText='Welcome '+userName+'! Download Free PDF Notes';
+
+function showLogin(){
+$("dashboard").classList.add("hidden");
+$("loginBox").classList.remove("hidden");
 }
-function notInterested(){
-document.getElementById('choiceBox').classList.add('hidden');
-document.getElementById('notesBox').classList.remove('hidden');
-document.getElementById('welcomeText').innerText='Welcome '+userName+'! Download Free PDF Notes';
+
+async function registered(user){
+const ref = doc(db,"students",user.uid);
+const snap = await getDoc(ref);
+return snap.exists() && snap.data().registered === true;
 }
-function logout(){location.reload();}
+
+$("signupBtn").onclick = async () => {
+const name = $("name").value.trim();
+const email = $("email").value.trim();
+const password = $("password").value;
+
+if(name.length < 3 || !email || password.length < 8){
+message("Enter name, valid email and password (8 characters minimum).");
+return;
+}
+
+try{
+const result = await createUserWithEmailAndPassword(auth,email,password);
+await setDoc(doc(db,"students",result.user.uid),{
+name,
+email,
+registered:true,
+createdAt:serverTimestamp()
+});
+await result.user.updateProfile?.({displayName:name});
+message("Account created successfully!");
+}catch(e){
+message(e.message);
+}
+};
+
+$("loginBtn").onclick = async () => {
+try{
+const result = await signInWithEmailAndPassword(
+auth,$("email").value.trim(),$("password").value
+);
+if(!(await registered(result.user))){
+await signOut(auth);
+message("Registration record not found. Contact administrator.");
+}
+}catch(e){message(e.message);}
+};
+
+$("forgotBtn").onclick = async () => {
+try{
+const email=$("email").value.trim();
+if(!email) throw new Error("Enter your email first.");
+await sendPasswordResetEmail(auth,email);
+message("Password reset email sent.");
+}catch(e){message(e.message);}
+};
+
+/* PHONE OTP */
+let confirmation = null;
+let recaptcha = null;
+
+function setupRecaptcha(){
+if(recaptcha) return;
+recaptcha = new RecaptchaVerifier(auth,"recaptcha-container",{});
+}
+
+$("sendOtpBtn").onclick = async () => {
+try{
+const phone=$("phone").value.trim();
+if(!phone.startsWith("+")) throw new Error("Use international format e.g. +923001234567");
+setupRecaptcha();
+confirmation=await signInWithPhoneNumber(auth,phone,recaptcha);
+message("OTP sent. Check your phone.");
+}catch(e){
+message(e.message);
+if(recaptcha){recaptcha.clear();recaptcha=null;}
+}
+};
+
+$("verifyOtpBtn").onclick = async () => {
+try{
+if(!confirmation) throw new Error("Please request OTP first.");
+const result=await confirmation.confirm($("otp").value.trim());
+
+const ref=doc(db,"students",result.user.uid);
+const snap=await getDoc(ref);
+
+if(!snap.exists()){
+await setDoc(ref,{
+phone:result.user.phoneNumber,
+registered:true,
+createdAt:serverTimestamp()
+});
+}
+message("Phone verified successfully.");
+}catch(e){message(e.message);}
+};
+
+$("logoutBtn").onclick=async()=>{
+await signOut(auth);
+showLogin();
+};
+
+onAuthStateChanged(auth,async user=>{
+if(!user){showLogin();return;}
+try{
+if(await registered(user)) showDashboard(user);
+else showLogin();
+}catch(e){
+showLogin();
+message("Could not verify registration. Please try again.");
+}
+});
 </script>
 </body>
 </html>
