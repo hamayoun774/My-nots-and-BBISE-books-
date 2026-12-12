@@ -32,6 +32,9 @@ input{width:100%;padding:17px 18px;border:2px solid #e5e7eb;border-radius:16px;m
 .moving-ad img{width:300px;height:420px;object-fit:cover;border-radius:14px}
 @keyframes moveAd{0%{transform:translateX(0)}50%{transform:translateX(-160px)}100%{transform:translateX(0)}}
 .ads-btn{background:#22c55e;color:white;padding:12px 22px;border-radius:12px;display:inline-block;margin-top:12px;font-weight:800;text-decoration:none}
+.choice-box{background:#f0fdf4;border:2px solid #22c55e;border-radius:20px;padding:22px;text-align:center;margin-bottom:10px}
+.join-btn{background:#22c55e;color:white;border:none;width:100%;padding:16px;border-radius:14px;font-size:17px;font-weight:900;cursor:pointer;margin-top:14px}
+.not-btn{background:#fff;border:2px solid #e5e7eb;color:#555;width:100%;padding:16px;border-radius:14px;font-size:17px;font-weight:800;cursor:pointer;margin-top:10px}
 </style>
 </head>
 <body>
@@ -55,6 +58,14 @@ input{width:100%;padding:17px 18px;border:2px solid #e5e7eb;border-radius:16px;m
 <input id="phone" placeholder="📱 Enter WhatsApp Number">
 <button class="btn" onclick="login()">Login & View Notes →</button>
 </div>
+<div id="choiceBox" class="hidden">
+<div class="choice-box">
+<h2>👥 WhatsApp Channel Join Karein?</h2>
+<p class="sub" id="choiceText">Daily Notes ke liye Channel Join karein?</p>
+<button class="join-btn" onclick="joinGroup()">✅ JOIN CHANNEL</button>
+<button class="not-btn" onclick="notInterested()">❌ Not Interested</button>
+</div>
+</div>
 <div id="notesBox" class="hidden">
 <h2>📚 Your Notes</h2>
 <p class="sub" id="welcomeText">Download Free PDF Notes</p>
@@ -77,17 +88,29 @@ input{width:100%;padding:17px 18px;border:2px solid #e5e7eb;border-radius:16px;m
 </div>
 <p class="footer"><b>Hamayoun Kakar Notes © 2026</b><br>Quetta, Balochistan</p>
 <script>
-function showNotes(name){
-document.getElementById('loginBox').classList.add('hidden');
-document.getElementById('notesBox').classList.remove('hidden');
-if(name){document.getElementById('welcomeText').innerText='Welcome '+name+'! Download Free PDF Notes';}
-}
+let userName=""; let userPhone="";
 function login(){
 let n=document.getElementById('name').value;
 let p=document.getElementById('phone').value;
 if(n.length<3){alert('Please enter your name');return}
 if(p.length<10){alert('Please enter correct WhatsApp number');return}
-showNotes(n);
+userName=n; userPhone=p;
+document.getElementById('loginBox').classList.add('hidden');
+document.getElementById('choiceBox').classList.remove('hidden');
+document.getElementById('choiceText').innerText='Welcome '+n+'! Daily Notes ke liye Channel Join karein?';
+}
+function joinGroup(){
+let msg="New Student JOIN Channel:%0AName: "+encodeURIComponent(userName)+"%0AWhatsApp: "+encodeURIComponent(userPhone);
+window.open("https://wa.me/923330128530?text="+msg,"_blank");
+setTimeout(function(){ window.open("https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28","_blank"); },800);
+document.getElementById('choiceBox').classList.add('hidden');
+document.getElementById('notesBox').classList.remove('hidden');
+document.getElementById('welcomeText').innerText='Welcome '+userName+'! Download Free PDF Notes';
+}
+function notInterested(){
+document.getElementById('choiceBox').classList.add('hidden');
+document.getElementById('notesBox').classList.remove('hidden');
+document.getElementById('welcomeText').innerText='Welcome '+userName+'! Download Free PDF Notes';
 }
 function logout(){location.reload();}
 </script>
