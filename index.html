@@ -7,8 +7,8 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f0f0f0}
-.header{background-image:url('header.jpg');background-size:cover;background-position:center;color:white;text-align:center;padding:25px 10px;text-shadow:0 2px 6px black}
-.header img{width:95px;height:95px;border-radius:50%;border:3px solid white;object-fit:cover}
+.header{background-image:url('profile.jpg');background-size:cover;background-position:center top;color:white;text-align:center;padding:25px 10px;text-shadow:0 2px 6px black}
+.header img{width:95px;height:95px;border-radius:50%;border:3px solid white;object-fit:cover;background:white}
 .header h1{font-size:26px;margin-top:8px}
 .header p{font-size:14px}
 #page1{background:#e3f2fd;padding:20px 12px 30px}
@@ -23,7 +23,6 @@ input{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:1
 .tutor img{width:100%;border-radius:12px}
 .tutor{text-align:center}
 .tutor h3{margin:10px 0 5px;color:#d32f2f}
-#choiceBox{display:none}
 #page2{display:none;background:#e8f5e9;padding:20px 12px 30px;min-height:100vh}
 .welcome{background:white;border-radius:15px;padding:20px;text-align:center;margin-bottom:15px}
 .welcome h2{font-size:32px;color:#2e7d32}
@@ -36,19 +35,20 @@ input{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:1
 </head>
 <body>
 <div class="header">
-<img src="profile.jpg" alt="Hamayoun Kakar">
+<img src="file_00000000814c8208b3e30a44cad69286.png" alt="Hamayoun Kakar">
 <h1>Hamayoun Kakar</h1>
 <p>BBISE Quetta | Free Notes | NMDCAT</p>
 </div>
 <div id="page1">
 <div class="card">
-<h2>🔐 Login</h2>
-<input type="text" id="userName" placeholder="Apna Naam likho">
-<input type="text" id="userNumber" placeholder="WhatsApp Number">
-<button class="btn btn-blue" onclick="doLogin()">Login Karo</button>
+<h2>Login</h2>
+<input type="text" id="userName" placeholder="Enter Your Name">
+<input type="text" id="userNumber" placeholder="Enter WhatsApp Number">
+<button class="btn btn-blue" onclick="doLogin()">Login</button>
+<p style="text-align:center;font-size:13px;color:#666;margin-top:5px">After Login, Notes Will Open Directly</p>
 </div>
 <div class="card">
-<h2>📚 Classes</h2>
+<h2>Classes</h2>
 <div class="grid">
 <div>1st Year<br><small>Notes + Past Papers</small></div>
 <div>2nd Year<br><small>Notes + Past Papers</small></div>
@@ -57,13 +57,58 @@ input{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:1
 </div>
 </div>
 <div class="card tutor">
-<img src="IMG_20261203_224315.png" alt="Home Tutor">
-<h3>🏠 Home Tutor Available</h3>
-<p>Quetta me Ghar pe Parhna hai? Rabta karo!</p>
+<img src="header.jpg" alt="Home Tutor">
+<h3>Home Tutor Available</h3>
+<p>Do You Want Home Tuition in Quetta? Contact Us!</p>
 <p><b>WhatsApp: 0333-0128530</b></p>
-<a href="https://wa.me/923330128530" class="btn btn-green">WhatsApp pe Rabta Karo</a>
+<a href="https://wa.me/923330128530" class="btn btn-green">Contact on WhatsApp</a>
+<a href="https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28" target="_blank" class="btn btn-blue">Join WhatsApp Channel</a>
 </div>
-<div class="card" id="choiceBox">
-<h2>Welcome! ❤️</h2>
-<p style="text-align:center" id="welcomeText"></p>
-<a href="https://whatsapp.com/channel/0029VbDY4kHHwX
+</div>
+<div id="page2">
+<div class="welcome">
+<h2>Welcome</h2>
+<p id="welcome2">Welcome, Student</p>
+<p>Select Your Notes and Past Papers Below</p>
+</div>
+<div class="section">
+<h3>1st Year</h3>
+<a href="#" class="note-btn">1st Year Physics Notes</a>
+<a href="#" class="note-btn">1st Year Chemistry Notes</a>
+<a href="#" class="note-btn">1st Year Biology Notes</a>
+<a href="#" class="note-btn">1st Year English Notes</a>
+<a href="FSC 1st Year Past Papers 2018-2025 BBISE QUETTA-1_compressed.pdf" target="_blank" class="past-btn">1st Year Past Papers (2018-2025) - BBISE Quetta</a>
+</div>
+<div class="section">
+<h3>2nd Year</h3>
+<a href="#" class="note-btn">2nd Year Physics Notes</a>
+<a href="#" class="note-btn">2nd Year Chemistry Notes</a>
+<a href="#" class="note-btn">2nd Year Biology Notes</a>
+<a href="#" class="note-btn">2nd Year English Notes</a>
+<a href="FSC 2nd Year Past Papers 2018-2025 BBISE QUETTA_compressed.pdf" target="_blank" class="past-btn">2nd Year Past Papers (2018-2025) - BBISE Quetta</a>
+</div>
+<div class="section">
+<h3>NMDCAT</h3>
+<a href="#" class="note-btn">NMDCAT Notes</a>
+<a href="#" class="note-btn">NMDCAT Past Papers</a>
+</div>
+<button class="btn btn-blue" onclick="goBack()">Back</button>
+</div>
+<div class="footer">Copyright 2026 Hamayoun Kakar - BBISE Quetta | WhatsApp: 0333-0128530</div>
+<script>
+function doLogin(){
+var n=document.getElementById('userName').value;
+if(n==""){alert("Please Enter Your Name");return;}
+document.getElementById('welcome2').innerText="Welcome, "+n;
+document.getElementById('page1').style.display='none';
+document.getElementById('page2').style.display='block';
+window.scrollTo(0,0);
+}
+function goBack(){
+document.getElementById('page2').style.display='none';
+document.getElementById('page1').style.display='block';
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
