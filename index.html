@@ -1,114 +1,421 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamayoun Kakar - BBISE Notes</title>
+
+<title>Hamayoun Kakar | Learn & Notes</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f0f0f0}
-.header{background-image:url('profile.jpg');background-size:cover;background-position:center top;color:white;text-align:center;padding:25px 10px;text-shadow:0 2px 6px black}
-.header img{width:95px;height:95px;border-radius:50%;border:3px solid white;object-fit:cover;background:white}
-.header h1{font-size:26px;margin-top:8px}
-.header p{font-size:14px}
-#page1{background:#e3f2fd;padding:20px 12px 30px}
-.card{background:white;border-radius:15px;padding:16px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
-.card h2{text-align:center;color:#1a237e;margin-bottom:12px}
-input{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:15px}
-.btn{display:block;width:100%;padding:14px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;text-align:center;text-decoration:none;margin:8px 0}
-.btn-blue{background:#1a237e;color:white}
-.btn-green{background:#25D366;color:white}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.grid div{background:#e8eaf6;padding:15px;border-radius:12px;text-align:center;font-weight:bold;color:#1a237e}
-.tutor img{width:100%;border-radius:12px}
-.tutor{text-align:center}
-.tutor h3{margin:10px 0 5px;color:#d32f2f}
-#page2{display:none;background:#e8f5e9;padding:20px 12px 30px;min-height:100vh}
-.welcome{background:white;border-radius:15px;padding:20px;text-align:center;margin-bottom:15px}
-.welcome h2{font-size:32px;color:#2e7d32}
-.note-btn{display:block;background:white;color:#1a237e;padding:14px;border-radius:12px;text-align:center;font-weight:bold;text-decoration:none;margin:8px 0;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
-.past-btn{display:block;background:#ff5722;color:white;padding:14px;border-radius:12px;text-align:center;font-weight:bold;text-decoration:none;margin:10px 0}
-.section{background:white;border-radius:15px;padding:16px;margin:12px 0}
-.section h3{color:#1a237e;margin-bottom:10px;text-align:center}
-.footer{text-align:center;padding:15px;font-size:13px;color:#666}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f1f5f9;
+color:#222;
+}
+
+/* HEADER */
+
+.header{
+background:
+linear-gradient(rgba(4,20,55,.78),rgba(4,20,55,.85)),
+url('header.jpg') center/cover no-repeat;
+color:white;
+text-align:center;
+padding:35px 15px;
+}
+
+.header img{
+width:110px;
+height:110px;
+border-radius:50%;
+border:4px solid white;
+object-fit:cover;
+}
+
+.header h1{
+font-size:28px;
+margin:12px 0 5px;
+}
+
+.header p{
+font-size:14px;
+}
+
+/* PAGE 1 */
+
+#page1{
+padding:18px 12px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:14px auto;
+max-width:550px;
+border-radius:18px;
+box-shadow:0 4px 15px #00000012;
+}
+
+.card h2{
+text-align:center;
+color:#173b78;
+margin-bottom:17px;
+}
+
+input{
+width:100%;
+padding:14px;
+margin:8px 0;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:14px;
+border:0;
+border-radius:12px;
+font-size:16px;
+font-weight:bold;
+text-align:center;
+text-decoration:none;
+margin-top:10px;
+cursor:pointer;
+}
+
+.btn-blue{
+background:#173b78;
+color:white;
+}
+
+.btn-green{
+background:#25D366;
+color:white;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.grid div{
+background:#eaf1ff;
+padding:20px 8px;
+border-radius:13px;
+text-align:center;
+color:#173b78;
+font-weight:bold;
+}
+
+.grid small{
+font-weight:normal;
+font-size:12px;
+}
+
+/* TUTOR */
+
+.tutor img{
+width:100%;
+height:230px;
+object-fit:cover;
+border-radius:13px;
+}
+
+.tutor h3{
+color:#d32f2f;
+text-align:center;
+margin:14px 0 8px;
+}
+
+.tutor p{
+text-align:center;
+line-height:1.7;
+}
+
+/* PAGE 2 */
+
+#page2{
+display:none;
+background:#eef8f0;
+padding:18px 12px;
+min-height:100vh;
+}
+
+.welcome{
+background:linear-gradient(135deg,#173b78,#2878c7);
+color:white;
+padding:28px 15px;
+border-radius:18px;
+text-align:center;
+margin:5px auto 18px;
+max-width:550px;
+}
+
+.welcome h2{
+font-size:32px;
+margin-bottom:8px;
+}
+
+.section{
+background:white;
+padding:18px;
+border-radius:17px;
+margin:14px auto;
+max-width:550px;
+box-shadow:0 3px 12px #00000010;
+}
+
+.section h3{
+text-align:center;
+color:#173b78;
+margin-bottom:15px;
+}
+
+.note-btn{
+display:block;
+background:#edf3ff;
+color:#173b78;
+padding:15px;
+border-radius:11px;
+margin:9px 0;
+text-decoration:none;
+font-weight:bold;
+}
+
+.past-btn{
+display:block;
+background:#ed572c;
+color:white;
+padding:15px;
+border-radius:11px;
+margin-top:12px;
+text-align:center;
+text-decoration:none;
+font-weight:bold;
+}
+
+.footer{
+background:#10294d;
+color:white;
+text-align:center;
+padding:20px 10px;
+font-size:13px;
+margin-top:20px;
+}
+
+@media(max-width:400px){
+.header h1{font-size:23px;}
+.grid div{padding:15px 5px;}
+}
 </style>
 </head>
+
 <body>
+
+<!-- HEADER -->
+
 <div class="header">
-<img src="file_00000000814c8208b3e30a44cad69286.png" alt="Hamayoun Kakar">
+
+<img src="file_00000000814c8208b3e30a44cad69286.png"
+alt="Hamayoun Kakar">
+
 <h1>Hamayoun Kakar</h1>
-<p>BBISE Quetta | Free Notes | NMDCAT</p>
+
+<p>BBISE Quetta | Free Notes | Past Papers | NMDCAT</p>
+
 </div>
+
+<!-- HOME PAGE -->
+
 <div id="page1">
+
 <div class="card">
-<h2>Login</h2>
-<input type="text" id="userName" placeholder="Enter Your Name">
-<input type="text" id="userNumber" placeholder="Enter WhatsApp Number">
-<button class="btn btn-blue" onclick="doLogin()">Login</button>
-<p style="text-align:center;font-size:13px;color:#666;margin-top:5px">After Login, Notes Will Open Directly</p>
+
+<h2>🎓 Student Login</h2>
+
+<input type="text" id="userName"
+placeholder="Enter Your Name">
+
+<input type="text" id="userNumber"
+placeholder="Enter WhatsApp Number">
+
+<button class="btn btn-blue" onclick="doLogin()">
+Login to Access Notes
+</button>
+
+<p style="text-align:center;color:#777;font-size:12px;margin-top:12px">
+Welcome to Hamayoun Kakar Educational Website
+</p>
+
 </div>
+
 <div class="card">
-<h2>Classes</h2>
+
+<h2>📚 Our Classes</h2>
+
 <div class="grid">
+
 <div>1st Year<br><small>Notes + Past Papers</small></div>
+
 <div>2nd Year<br><small>Notes + Past Papers</small></div>
+
 <div>9th Class<br><small>Coming Soon</small></div>
+
 <div>10th Class<br><small>Coming Soon</small></div>
+
 </div>
 </div>
+
+<!-- HOME TUTOR -->
+
 <div class="card tutor">
-<img src="header.jpg" alt="Home Tutor">
+
+<img src="tutor.jpg" alt="Home Tutor">
+
 <h3>Home Tutor Available</h3>
-<p>Do You Want Home Tuition in Quetta? Contact Us!</p>
+
+<p>Quality Home Tuition Available in Quetta.</p>
+
 <p><b>WhatsApp: 0333-0128530</b></p>
-<a href="https://wa.me/923330128530" class="btn btn-green">Contact on WhatsApp</a>
-<a href="https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28" target="_blank" class="btn btn-blue">Join WhatsApp Channel</a>
+
+<a href="https://wa.me/923330128530"
+class="btn btn-green">
+Contact on WhatsApp
+</a>
+
+<a href="https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28"
+target="_blank"
+class="btn btn-blue">
+Join WhatsApp Channel
+</a>
+
 </div>
+
 </div>
+
+<!-- NOTES PAGE -->
+
 <div id="page2">
+
 <div class="welcome">
-<h2>Welcome</h2>
+
+<h2>Welcome 🎓</h2>
+
 <p id="welcome2">Welcome, Student</p>
+
 <p>Select Your Notes and Past Papers Below</p>
+
 </div>
+
 <div class="section">
-<h3>1st Year</h3>
-<a href="#" class="note-btn">1st Year Physics Notes</a>
-<a href="#" class="note-btn">1st Year Chemistry Notes</a>
-<a href="#" class="note-btn">1st Year Biology Notes</a>
-<a href="#" class="note-btn">1st Year English Notes</a>
-<a href="FSC 1st Year Past Papers 2018-2025 BBISE QUETTA-1_compressed.pdf" target="_blank" class="past-btn">1st Year Past Papers (2018-2025) - BBISE Quetta</a>
+
+<h3>📘 1st Year Notes</h3>
+
+<a href="#" class="note-btn">Physics Notes</a>
+
+<a href="#" class="note-btn">Chemistry Notes</a>
+
+<a href="#" class="note-btn">Biology Notes</a>
+
+<a href="#" class="note-btn">English Notes</a>
+
+<a href="FSC 1st Year Past Papers 2018-2025 BBISE QUETTA-1_compressed.pdf"
+target="_blank" class="past-btn">
+1st Year Past Papers (2018-2025)
+</a>
+
 </div>
+
 <div class="section">
-<h3>2nd Year</h3>
-<a href="#" class="note-btn">2nd Year Physics Notes</a>
-<a href="#" class="note-btn">2nd Year Chemistry Notes</a>
-<a href="#" class="note-btn">2nd Year Biology Notes</a>
-<a href="#" class="note-btn">2nd Year English Notes</a>
-<a href="FSC 2nd Year Past Papers 2018-2025 BBISE QUETTA_compressed.pdf" target="_blank" class="past-btn">2nd Year Past Papers (2018-2025) - BBISE Quetta</a>
+
+<h3>📗 2nd Year Notes</h3>
+
+<a href="#" class="note-btn">Physics Notes</a>
+
+<a href="#" class="note-btn">Chemistry Notes</a>
+
+<a href="#" class="note-btn">Biology Notes</a>
+
+<a href="#" class="note-btn">English Notes</a>
+
+<a href="FSC 2nd Year Past Papers 2018-2025 BBISE QUETTA_compressed.pdf"
+target="_blank" class="past-btn">
+2nd Year Past Papers (2018-2025)
+</a>
+
 </div>
+
 <div class="section">
-<h3>NMDCAT</h3>
+
+<h3>🩺 NMDCAT Preparation</h3>
+
 <a href="#" class="note-btn">NMDCAT Notes</a>
+
 <a href="#" class="note-btn">NMDCAT Past Papers</a>
+
 </div>
-<button class="btn btn-blue" onclick="goBack()">Back</button>
+
+<button class="btn btn-blue" onclick="goBack()">
+← Back to Home
+</button>
+
 </div>
-<div class="footer">Copyright 2026 Hamayoun Kakar - BBISE Quetta | WhatsApp: 0333-0128530</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<p>© 2026 Hamayoun Kakar</p>
+
+<p>BBISE Quetta | Educational Website</p>
+
+<p>WhatsApp: 0333-0128530</p>
+
+</div>
+
 <script>
+
 function doLogin(){
-var n=document.getElementById('userName').value;
-if(n==""){alert("Please Enter Your Name");return;}
-document.getElementById('welcome2').innerText="Welcome, "+n;
-document.getElementById('page1').style.display='none';
-document.getElementById('page2').style.display='block';
-window.scrollTo(0,0);
+
+var n=document.getElementById("userName").value.trim();
+
+if(n===""){
+alert("Please Enter Your Name");
+return;
 }
+
+document.getElementById("welcome2").innerText=
+"Welcome, "+n;
+
+document.getElementById("page1").style.display="none";
+
+document.getElementById("page2").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
 function goBack(){
-document.getElementById('page2').style.display='none';
-document.getElementById('page1').style.display='block';
+
+document.getElementById("page2").style.display="none";
+
+document.getElementById("page1").style.display="block";
+
 window.scrollTo(0,0);
+
 }
+
 </script>
+
 </body>
 </html>
