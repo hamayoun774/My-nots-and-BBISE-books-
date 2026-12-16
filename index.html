@@ -6,32 +6,34 @@
 <title>Hamayoun Kakar | Learn & Notes</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f1f5f9;color:#222}
+body{background:#eef2f7;color:#222}
 .header{background:linear-gradient(rgba(4,20,55,.65),rgba(4,20,55,.75)),url('header.jpg') center/cover no-repeat;color:white;text-align:center;padding:35px 15px}
-.header img{
-width:160px;
-height:160px;
-object-fit:cover;
-border-radius:50%;
-border:4px solid transparent;
-background:linear-gradient(white,white) padding-box, linear-gradient(45deg,#25D366,#2878c7,#ffcc00) border-box;
-box-shadow:0 8px 25px rgba(0,0,0,.35);
-padding:3px;
-}
+.header img{width:160px;height:160px;object-fit:cover;border-radius:50%;border:4px solid transparent;background:linear-gradient(white,white) padding-box, linear-gradient(45deg,#25D366,#2878c7,#ffcc00) border-box;box-shadow:0 8px 25px rgba(0,0,0,.35);padding:3px}
 .header h1{font-size:28px;margin:12px 0 5px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 .header p{font-size:14px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
-#page1{padding:18px 12px}
-.card{background:white;padding:20px;margin:14px auto;max-width:550px;border-radius:18px;box-shadow:0 4px 15px #00000012}
-.card h2{text-align:center;color:#173b78;margin-bottom:17px}
-input{width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
+
+/* MIDDLE PROFESSIONAL DESIGN */
+#page1{padding:20px 12px}
+.card{background:linear-gradient(180deg,#ffffff,#f7f9ff);padding:22px;margin:16px auto;max-width:550px;border-radius:22px;box-shadow:0 10px 30px rgba(23,59,120,.12);border:1px solid #e6edff}
+.card h2{text-align:center;color:#173b78;margin-bottom:18px;font-size:22px}
+.card h2::after{content:"";display:block;width:60px;height:4px;background:linear-gradient(90deg,#25D366,#2878c7);margin:10px auto 0;border-radius:10px}
+input{width:100%;padding:14px;margin:8px 0;border:1.5px solid #dbe4ff;border-radius:12px;font-size:15px;background:#fbfcff;outline:none}
+input:focus{border-color:#2878c7;box-shadow:0 0 0 3px #2878c722}
 .btn{display:block;width:100%;padding:14px;border:0;border-radius:12px;font-size:16px;font-weight:bold;text-align:center;text-decoration:none;margin-top:10px;cursor:pointer}
-.btn-blue{background:#173b78;color:white}
-.btn-green{background:#25D366;color:white}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.grid div{background:#eaf1ff;padding:20px 8px;border-radius:13px;text-align:center;color:#173b78;font-weight:bold}
-.grid small{font-weight:normal;font-size:12px}
-.tutor img{width:100%;height:auto;border-radius:13px;background:#f5f5f5}
-.tutor h3{color:#d32f2f;text-align:center;margin:14px 0 8px}
+.btn-blue{background:linear-gradient(135deg,#173b78,#2878c7);color:white;box-shadow:0 6px 15px rgba(23,59,120,.3)}
+.btn-green{background:linear-gradient(135deg,#1eb856,#25D366);color:white;box-shadow:0 6px 15px rgba(37,211,102,.3)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid div{background:linear-gradient(135deg,#eaf1ff,#ffffff);padding:22px 8px;border-radius:16px;text-align:center;color:#173b78;font-weight:bold;border:1px solid #dce6ff;box-shadow:0 5px 15px rgba(0,0,0,.06)}
+.grid small{font-weight:normal;font-size:12px;color:#666}
+
+/* TUTOR - ROUND + FULL GUMAO */
+.tutor{overflow:hidden}
+.tutor-img-wrap{width:180px;height:180px;margin:0 auto;position:relative}
+.tutor-img-wrap::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(#25D366,#2878c7,#ffcc00,#25D366);animation:spin 4s linear infinite;z-index:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tutor img{width:170px;height:170px;object-fit:cover;border-radius:50%;border:4px solid white;position:relative;z-index:1;margin:5px;animation:fullGumao 5s linear infinite;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+@keyframes fullGumao{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.tutor h3{color:#d32f2f;text-align:center;margin:16px 0 8px;font-size:20px}
 .tutor p{text-align:center;line-height:1.7}
 .footer{background:#10294d;color:white;text-align:center;padding:20px 10px;font-size:13px;margin-top:20px}
 </style>
@@ -63,7 +65,9 @@ input{width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:1
 </div>
 
 <div class="card tutor">
+<div class="tutor-img-wrap">
 <img src="tutor.png" alt="Home Tutor">
+</div>
 <h3>Home Tutor Available</h3>
 <p>Quality Home Tuition Available in Quetta.</p>
 <p><b>WhatsApp: 0333-0128530</b></p>
