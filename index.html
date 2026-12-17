@@ -24,7 +24,6 @@ body{background:#eef3fb;color:#222;line-height:1.5}
 .hero h2 span{color:#0871ee}
 .hero p{font-size:14px;color:#555}
 .btn{display:inline-block;background:#0864df;color:white;text-decoration:none;padding:10px 15px;border-radius:8px;font-size:13px;font-weight:bold;margin-top:12px}
-.btn:hover{background:#06449b}
 .btn-white{background:white;color:#0864df;border:1px solid #0864df}
 .search{display:flex;background:white;padding:7px;border-radius:12px;margin:18px 0;box-shadow:0 3px 10px #0001}
 .search input{flex:1;min-width:0;border:0;outline:none;padding:10px;font-size:14px}
@@ -58,19 +57,14 @@ body{background:#eef3fb;color:#222;line-height:1.5}
 
 <body>
 
-<!-- HEADER -->
 <header class="header">
-<img src="hamayoun.jpg" class="profile"
-alt="Hamayoun Kakar"
-onerror="this.style.display='none'">
-
+<img src="header.jpg" class="profile" alt="Hamayoun Kakar">
 <div>
 <h1>Hamayoun Kakar <span>Notes</span></h1>
 <p>BBISE Quetta • Free Notes • Guess Papers • MCQs</p>
 </div>
 </header>
 
-<!-- NAVIGATION -->
 <nav class="nav">
 <a href="#home">Home</a>
 <a href="#classes">Classes</a>
@@ -83,29 +77,21 @@ onerror="this.style.display='none'">
 
 <main class="container">
 
-<!-- HOME -->
 <section class="hero" id="home">
 <small>✦ WELCOME TO OUR EDUCATION PLATFORM</small>
-<h2>Learn Better With<br>
-<span>Hamayoun Kakar Notes</span></h2>
-<p>
-Your free educational platform for Matric and Intermediate students.
-Get notes, MCQs, guess papers and past papers in one place.
-</p>
+<h2>Learn Better With<br><span>Hamayoun Kakar Notes</span></h2>
+<p>Your free educational platform for Matric and Intermediate students. Get notes, MCQs, guess papers and past papers in one place.</p>
 <a href="#classes" class="btn">Explore Classes →</a>
 <a href="#nmdcat" class="btn btn-white">NMDCAT Preparation</a>
 </section>
 
-<!-- SEARCH -->
 <div class="search">
-<input type="text" id="search"
-placeholder="Search classes, subjects, notes and papers...">
+<input type="text" id="search" placeholder="Search classes, subjects, notes and papers...">
 <button onclick="searchWebsite()">Search</button>
 </div>
 
 <p id="result" style="font-size:13px;color:#0871ee"></p>
 
-<!-- CLASSES -->
 <section class="section" id="classes">
 <div class="heading"><h2>📚 Browse Classes</h2></div>
 
@@ -115,10 +101,8 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>📗 1st Year</h3>
 <p>Class 11 • FA / FSc</p>
 <div class="subjects">
-<a href="#notes">Physics</a>
-<a href="#notes">Chemistry</a>
-<a href="#notes">Biology</a>
-<a href="#notes">English</a>
+<a href="#notes">Physics</a><a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a><a href="#notes">English</a>
 </div>
 <a href="#notes" class="btn">Open Notes →</a>
 </div>
@@ -127,10 +111,8 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>📙 2nd Year</h3>
 <p>Class 12 • FA / FSc</p>
 <div class="subjects">
-<a href="#notes">Physics</a>
-<a href="#notes">Chemistry</a>
-<a href="#notes">Biology</a>
-<a href="#notes">English</a>
+<a href="#notes">Physics</a><a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a><a href="#notes">English</a>
 </div>
 <a href="#notes" class="btn">Open Notes →</a>
 </div>
@@ -139,10 +121,8 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>📘 9th Class</h3>
 <p>Matric • Class 9</p>
 <div class="subjects">
-<a href="#notes">Physics</a>
-<a href="#notes">Chemistry</a>
-<a href="#notes">Biology</a>
-<a href="#notes">Math</a>
+<a href="#notes">Physics</a><a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a><a href="#notes">Math</a>
 </div>
 <a href="#notes" class="btn">Open Notes →</a>
 </div>
@@ -151,10 +131,8 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>📕 10th Class</h3>
 <p>Matric • Class 10</p>
 <div class="subjects">
-<a href="#notes">Physics</a>
-<a href="#notes">Chemistry</a>
-<a href="#notes">Biology</a>
-<a href="#notes">Math</a>
+<a href="#notes">Physics</a><a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a><a href="#notes">Math</a>
 </div>
 <a href="#notes" class="btn">Open Notes →</a>
 </div>
@@ -163,8 +141,7 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>🧪 Pre-Medical</h3>
 <p>Intermediate • Medical Group</p>
 <div class="subjects">
-<a href="#notes">Biology</a>
-<a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a><a href="#notes">Chemistry</a>
 <a href="#notes">Physics</a>
 </div>
 <a href="#notes" class="btn">Open Notes →</a>
@@ -174,10 +151,8 @@ placeholder="Search classes, subjects, notes and papers...">
 <h3>🩺 NMDCAT</h3>
 <p>Medical Entry Test Preparation</p>
 <div class="subjects">
-<a href="#notes">Biology</a>
-<a href="#notes">Chemistry</a>
-<a href="#notes">Physics</a>
-<a href="#notes">English</a>
+<a href="#notes">Biology</a><a href="#notes">Chemistry</a>
+<a href="#notes">Physics</a><a href="#notes">English</a>
 </div>
 <a href="#notes" class="btn">Explore Preparation →</a>
 </div>
@@ -185,7 +160,6 @@ placeholder="Search classes, subjects, notes and papers...">
 </div>
 </section>
 
-<!-- NOTES -->
 <section class="section" id="notes">
 <div class="heading"><h2>📖 Study Notes</h2></div>
 
@@ -193,72 +167,28 @@ placeholder="Search classes, subjects, notes and papers...">
 
 <div class="resource">
 <div>
-<b>Physics 1st Year Complete Notes</b>
-<small>PDF • 1st Year</small>
-</div>
-<a class="download" href="pdf/physics-1st-year.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
-<b>Chemistry 2nd Year Notes</b>
-<small>PDF • 2nd Year</small>
-</div>
-<a class="download" href="pdf/chemistry-2nd-year.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
-<b>Biology 10th Class Notes</b>
-<small>PDF • Class 10</small>
-</div>
-<a class="download" href="pdf/biology-10th.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
 <b>NMDCAT English Complete Notes</b>
 <small>PDF • Entry Test</small>
 </div>
-<a class="download" href="pdf/nmdcat-english.pdf" download>⬇ Download</a>
+<a class="download" href="mdcat-english.pdf" download>⬇ Download</a>
 </div>
 
 </div>
 </section>
 
-<!-- GUESS PAPERS -->
 <section class="section" id="guess">
 <div class="heading"><h2>📝 Guess Papers</h2></div>
 <div class="resources searchable">
-
 <div class="resource">
 <div>
-<b>1st Year Guess Papers</b>
-<small>PDF • 2026</small>
+<b>Guess Papers</b>
+<small>New papers will be uploaded soon.</small>
 </div>
-<a class="download" href="pdf/1st-year-guess.pdf" download>⬇ Download</a>
+<span>Coming Soon</span>
 </div>
-
-<div class="resource">
-<div>
-<b>2nd Year Guess Papers</b>
-<small>PDF • 2026</small>
-</div>
-<a class="download" href="pdf/2nd-year-guess.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
-<b>10th Class Guess Papers</b>
-<small>PDF • 2026</small>
-</div>
-<a class="download" href="pdf/10th-guess.pdf" download>⬇ Download</a>
-</div>
-
 </div>
 </section>
 
-<!-- PAST PAPERS -->
 <section class="section" id="past">
 <div class="heading"><h2>📄 Past Papers</h2></div>
 
@@ -266,49 +196,30 @@ placeholder="Search classes, subjects, notes and papers...">
 
 <div class="resource">
 <div>
-<b>9th Class Past Papers</b>
+<b>1st Year Past Paper</b>
 <small>PDF • BBISE Quetta</small>
 </div>
-<a class="download" href="pdf/9th-past-papers.pdf" download>⬇ Download</a>
+<a class="download" href="Pdf1st%20year%20past%20paper.pdf" download>⬇ Download</a>
 </div>
 
 <div class="resource">
 <div>
-<b>10th Class Past Papers</b>
+<b>2nd Year Past Paper</b>
 <small>PDF • BBISE Quetta</small>
 </div>
-<a class="download" href="pdf/10th-past-papers.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
-<b>1st Year Past Papers</b>
-<small>PDF • BBISE Quetta</small>
-</div>
-<a class="download" href="pdf/1st-year-past-papers.pdf" download>⬇ Download</a>
-</div>
-
-<div class="resource">
-<div>
-<b>2nd Year Past Papers</b>
-<small>PDF • BBISE Quetta</small>
-</div>
-<a class="download" href="pdf/2nd-year-past-papers.pdf" download>⬇ Download</a>
+<a class="download" href="FSC%202nd%20Year%20Past%20Paper.pdf" download>⬇ Download</a>
 </div>
 
 </div>
 </section>
 
-<!-- ABOUT -->
 <section class="section" id="about">
 <div class="heading"><h2>About Us</h2></div>
 <div class="info">
 <h3>Hamayoun Kakar Notes</h3>
-<p>
-Hamayoun Kakar Notes is an educational platform designed
-to help students prepare for their examinations.
-Our goal is to provide free study material, notes,
-guess papers, MCQs and past papers.
+<p>Hamayoun Kakar Notes is an educational platform designed to help students prepare for their examinations.</p>
+<p style="margin-top:12px">
+We provide free study material, notes, MCQs and past papers.
 </p>
 <p style="margin-top:12px">
 <strong>Our Mission:</strong> Free and quality education for everyone.
@@ -318,11 +229,9 @@ guess papers, MCQs and past papers.
 
 </main>
 
-<!-- FOOTER -->
 <footer class="footer">
 <h2>Hamayoun Kakar <span style="color:#63c5ff">Notes</span></h2>
 <p>Free Education • Free Notes • Better Future</p>
-
 <div style="margin-top:15px">
 <a href="#home">Home</a>
 <a href="#classes">Classes</a>
@@ -331,38 +240,33 @@ guess papers, MCQs and past papers.
 <a href="#past">Past Papers</a>
 <a href="#about">About</a>
 </div>
-
 <p style="margin-top:20px">
 © 2026 Hamayoun Kakar Notes. All Rights Reserved.
 </p>
 <p>Made with ❤️ for Students of Pakistan</p>
 </footer>
 
-<!-- SEARCH SYSTEM -->
 <script>
 function searchWebsite(){
+let value=document.getElementById("search").value.toLowerCase().trim();
 
-let value=document.getElementById("search")
-.value.toLowerCase().trim();
+let items=document.querySelectorAll(
+".searchable .resource, .searchable .card"
+);
 
-let items=document.querySelectorAll(".searchable .resource, .searchable .card");
 let count=0;
 
 items.forEach(item=>{
 let match=item.innerText.toLowerCase().includes(value);
-
 item.classList.toggle("hidden",!match);
-
 if(match && value!=="") count++;
 });
 
 document.getElementById("result").innerText=
-value==="" ? "" :
-count+" matching results found.";
+value==="" ? "" : count+" matching results found.";
 }
 
-document.getElementById("search")
-.addEventListener("input",searchWebsite);
+document.getElementById("search").addEventListener("input",searchWebsite);
 </script>
 
 </body>
