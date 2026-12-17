@@ -1,117 +1,369 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamayoun Kakar Notes</title>
+<title>Hamayoun Kakar Notes | BBISE Quetta</title>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#eef3fb;color:#222}
-.header{background:#0a2a6b;color:white;display:flex;align-items:center;gap:12px;padding:14px 15px}
-.logo{width:58px;height:58px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;border:2px solid #4da3ff}
-.header h1{font-size:24px;line-height:1.1}
-.header h1 span{color:#4da3ff}
-.header p{font-size:11px;color:#cfe0ff;margin-top:3px}
-.nav{background:white;display:flex;gap:22px;padding:12px 15px;overflow-x:auto;white-space:nowrap;box-shadow:0 2px 10px #0001;position:sticky;top:0}
-.nav a{text-decoration:none;color:#222;font-weight:bold;font-size:14px}
-.nav a.active{color:#0a5ae8;border-bottom:3px solid #0a5ae8;padding-bottom:5px}
-.container{padding:14px}
-.welcome{background:linear-gradient(120deg,#eef4ff,#e8f2ff);border-radius:18px;padding:22px;overflow:hidden}
-.welcome small{background:#dbe9ff;color:#0a5ae8;padding:5px 10px;border-radius:20px;font-weight:bold;font-size:11px}
-.welcome h2{font-size:28px;margin:12px 0 8px;line-height:1.2}
-.welcome h2 span{color:#0a5ae8}
-.welcome p{font-size:13px;color:#555;line-height:1.6}
-.btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.btn-blue{background:#0a5ae8;color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:bold}
-.btn-white{background:white;color:#222;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:bold;border:1px solid #ccc}
-.search-box{background:white;display:flex;padding:6px;border-radius:12px;margin-top:16px;box-shadow:0 3px 10px #0001}
-.search-box input{flex:1;border:0;outline:none;padding:10px;font-size:14px}
-.search-box button{background:#0a5ae8;color:white;border:0;padding:10px 18px;border-radius:9px;font-weight:bold}
-.popular{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0;font-size:12px;align-items:center}
-.popular span{background:#dceaff;padding:6px 10px;border-radius:20px}
-.title{display:flex;justify-content:space-between;align-items:center;margin:18px 0 12px}
-.title h2{font-size:20px}
-.title a{color:#0a5ae8;text-decoration:none;font-weight:bold;font-size:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:white;padding:15px;border-radius:16px;box-shadow:0 5px 15px #0001}
+body{background:#eef3fb;color:#222;line-height:1.5}
+.header{background:linear-gradient(120deg,#071d50,#1258bd);color:white;padding:18px;display:flex;align-items:center;gap:15px}
+.profile{width:75px;height:75px;border-radius:50%;object-fit:cover;border:3px solid white;background:white}
+.header h1{font-size:23px}
+.header h1 span{color:#63c5ff}
+.header p{font-size:12px;color:#d8e8ff}
+.nav{background:white;display:flex;gap:20px;padding:13px;overflow-x:auto;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px #0002}
+.nav a{color:#222;text-decoration:none;font-weight:bold;white-space:nowrap;font-size:13px}
+.nav a:hover{color:#0871ee}
+.container{max-width:1100px;margin:auto;padding:15px}
+.hero{background:linear-gradient(120deg,#dceaff,#eff8ff);padding:25px;border-radius:18px;margin:10px 0}
+.hero small{color:#0864d9;font-weight:bold}
+.hero h2{font-size:28px;margin:12px 0}
+.hero h2 span{color:#0871ee}
+.hero p{font-size:14px;color:#555}
+.btn{display:inline-block;background:#0864df;color:white;text-decoration:none;padding:10px 15px;border-radius:8px;font-size:13px;font-weight:bold;margin-top:12px}
+.btn:hover{background:#06449b}
+.btn-white{background:white;color:#0864df;border:1px solid #0864df}
+.search{display:flex;background:white;padding:7px;border-radius:12px;margin:18px 0;box-shadow:0 3px 10px #0001}
+.search input{flex:1;min-width:0;border:0;outline:none;padding:10px;font-size:14px}
+.search button{background:#0864df;color:white;border:0;padding:10px 18px;border-radius:8px}
+.heading{display:flex;justify-content:space-between;margin:25px 0 13px}
+.heading h2{font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.card{background:white;border-radius:14px;padding:16px;box-shadow:0 3px 12px #0001}
 .card h3{font-size:17px}
-.card p{font-size:12px;color:#666;margin:4px 0 12px}
-.card .btn{display:block;background:#0a5ae8;color:white;text-align:center;padding:11px;border-radius:9px;text-decoration:none;font-size:13px;font-weight:bold}
-.resources{background:white;border-radius:16px;overflow:hidden}
-.res{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid #eee;gap:10px}
-.res b{font-size:13px}
-.res small{color:#777;font-size:11px}
-.down{width:36px;height:36px;background:#eef4ff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
-.viewall{display:block;text-align:center;margin:14px auto;border:1px solid #0a5ae8;color:#0a5ae8;padding:10px;border-radius:10px;text-decoration:none;width:230px;font-weight:bold}
-.footer{background:#0a2a6b;color:white;padding:22px 18px;margin:10px 14px 14px;border-radius:18px}
-.footer h3{font-size:19px}
-.footer h3 span{color:#4da3ff}
-.footer p{font-size:12px;color:#cfe0ff;margin-top:4px}
-.footer ul{list-style:none;margin-top:14px;font-size:13px;line-height:1.8}
-.footer .copy{text-align:center;font-size:11px;color:#aebfde;border-top:1px solid #ffffff22;padding-top:12px;margin-top:14px}
+.card p{font-size:12px;color:#666;margin-top:5px}
+.subjects{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.subjects a{background:#e8f1ff;color:#0758c8;padding:7px 10px;border-radius:7px;text-decoration:none;font-size:12px}
+.resources{background:white;border-radius:14px;overflow:hidden}
+.resource{padding:14px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.resource b{font-size:13px}
+.resource small{display:block;color:#777;font-size:11px}
+.download{background:#0864df;color:white;text-decoration:none;padding:9px 12px;border-radius:8px;font-size:12px;white-space:nowrap}
+.section{margin-top:30px;scroll-margin-top:65px}
+.info{background:white;padding:20px;border-radius:14px;margin-top:15px}
+.info p{font-size:14px;color:#555}
+.footer{background:#071d50;color:white;padding:25px;margin-top:30px;text-align:center}
+.footer p{font-size:13px;color:#cbdcff;margin-top:8px}
+.footer a{color:#9dcaff;text-decoration:none;margin:7px;font-size:13px}
+.hidden{display:none!important}
+@media(min-width:650px){
+.grid{grid-template-columns:repeat(3,1fr)}
+.hero h2{font-size:36px}
+}
 </style>
 </head>
+
 <body>
 
-<div class="header">
-<div class="logo">📚</div>
-<div><h1>Hamayoun Kakar <span>Notes</span></h1><p>Notes • Guess Papers • MCQs • Past Papers</p></div>
+<!-- HEADER -->
+<header class="header">
+<img src="hamayoun.jpg" class="profile"
+alt="Hamayoun Kakar"
+onerror="this.style.display='none'">
+
+<div>
+<h1>Hamayoun Kakar <span>Notes</span></h1>
+<p>BBISE Quetta • Free Notes • Guess Papers • MCQs</p>
+</div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+<a href="#home">Home</a>
+<a href="#classes">Classes</a>
+<a href="#notes">Notes</a>
+<a href="#guess">Guess Papers</a>
+<a href="#past">Past Papers</a>
+<a href="#nmdcat">NMDCAT</a>
+<a href="#about">About</a>
+</nav>
+
+<main class="container">
+
+<!-- HOME -->
+<section class="hero" id="home">
+<small>✦ WELCOME TO OUR EDUCATION PLATFORM</small>
+<h2>Learn Better With<br>
+<span>Hamayoun Kakar Notes</span></h2>
+<p>
+Your free educational platform for Matric and Intermediate students.
+Get notes, MCQs, guess papers and past papers in one place.
+</p>
+<a href="#classes" class="btn">Explore Classes →</a>
+<a href="#nmdcat" class="btn btn-white">NMDCAT Preparation</a>
+</section>
+
+<!-- SEARCH -->
+<div class="search">
+<input type="text" id="search"
+placeholder="Search classes, subjects, notes and papers...">
+<button onclick="searchWebsite()">Search</button>
 </div>
 
-<div class="nav">
-<a href="index.html" class="active">Home</a>
-<a href="notes.html">Notes</a>
-<a href="#">Guess Papers</a>
-<a href="#">MCQs</a>
-<a href="#">Past Papers</a>
-<a href="#">About</a>
+<p id="result" style="font-size:13px;color:#0871ee"></p>
+
+<!-- CLASSES -->
+<section class="section" id="classes">
+<div class="heading"><h2>📚 Browse Classes</h2></div>
+
+<div class="grid searchable">
+
+<div class="card">
+<h3>📗 1st Year</h3>
+<p>Class 11 • FA / FSc</p>
+<div class="subjects">
+<a href="#notes">Physics</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a>
+<a href="#notes">English</a>
+</div>
+<a href="#notes" class="btn">Open Notes →</a>
 </div>
 
-<div class="container">
-<div class="welcome">
-<small>✦ WELCOME TO</small>
-<h2>Welcome to<br><span>Hamayoun Kakar Notes</span></h2>
-<p>Your trusted source for free, quality study material for Matric & Intermediate students. Download notes, guess papers and MCQs — all in one place!</p>
-<div class="btns"><a href="#classes" class="btn-blue">⬇ Explore Notes →</a><a href="nmdcat.html" class="btn-white">NMDCAT Prep</a></div>
+<div class="card">
+<h3>📙 2nd Year</h3>
+<p>Class 12 • FA / FSc</p>
+<div class="subjects">
+<a href="#notes">Physics</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a>
+<a href="#notes">English</a>
+</div>
+<a href="#notes" class="btn">Open Notes →</a>
 </div>
 
-<div class="search-box"><input type="text" id="search" placeholder="Search notes, papers, MCQs..." onkeyup="searchCards()"><button>Search</button></div>
-<div class="popular">Popular: <span>Physics</span><span>Chemistry</span><span>Biology</span><span>Guess Papers 2026</span></div>
-
-<div class="title"><h2>Browse Classes</h2><a href="#">View All →</a></div>
-<div class="grid" id="classGrid">
-<div class="card"><h3>📗 1st Year</h3><p>FA / FSc • Notes & MCQs</p><a href="firstyear.html" class="btn">Open Class →</a></div>
-<div class="card"><h3>📙 2nd Year</h3><p>FA / FSc • Notes & MCQs</p><a href="secondyear.html" class="btn">Open Class →</a></div>
-<div class="card"><h3>📘 9th Class</h3><p>Matric • All Subjects</p><a href="class9.html" class="btn">Open Class →</a></div>
-<div class="card"><h3>🧪 10th Class</h3><p>Matric • All Subjects</p><a href="class10.html" class="btn">Open Class →</a></div>
-<div class="card"><h3>💓 Pre-Medical</h3><p>FSc • Biology • Chem • Physics</p><a href="premedical.html" class="btn">Open Class →</a></div>
-<div class="card"><h3>🩺 NMDCAT</h3><p>Entry Test • Complete Prep</p><a href="nmdcat.html" class="btn">Open Class →</a></div>
+<div class="card">
+<h3>📘 9th Class</h3>
+<p>Matric • Class 9</p>
+<div class="subjects">
+<a href="#notes">Physics</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a>
+<a href="#notes">Math</a>
+</div>
+<a href="#notes" class="btn">Open Notes →</a>
 </div>
 
-<div class="title"><h2>Latest Study Resources</h2><a href="#">View All →</a></div>
-<div class="resources">
-<div class="res"><div><b>Physics 1st Year Chapter 1-12 Complete Notes</b><br><small>1st Year • PDF • 2.4 MB • New</small></div><div class="down">⬇</div></div>
-<div class="res"><div><b>Chemistry 2nd Year Guess Papers 2026</b><br><small>2nd Year • PDF • 1.1 MB • 2 days ago</small></div><div class="down">⬇</div></div>
-<div class="res"><div><b>Biology 10th Class MCQs (All Chapters)</b><br><small>10th Class • PDF • 3.2 MB • 1 week ago</small></div><div class="down">⬇</div></div>
-<div class="res"><div><b>NMDCAT Biology Solved MCQs 2025</b><br><small>NMDCAT • PDF • 4.0 MB • Hot</small></div><div class="down">⬇</div></div>
+<div class="card">
+<h3>📕 10th Class</h3>
+<p>Matric • Class 10</p>
+<div class="subjects">
+<a href="#notes">Physics</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Biology</a>
+<a href="#notes">Math</a>
 </div>
-<a href="#" class="viewall">View All Resources →</a>
-</div>
-
-<div class="footer">
-<h3>Hamayoun Kakar <span>Notes</span></h3>
-<p>Free notes, guess papers & MCQs for students of Pakistan.</p>
-<ul><li>Home</li><li>Notes</li><li>Guess Papers</li><li>MCQs</li><li>NMDCAT</li></ul>
-<div class="copy">© 2026 Hamayoun Kakar Notes. All Rights Reserved.<br>Made with ❤️ for Students</div>
+<a href="#notes" class="btn">Open Notes →</a>
 </div>
 
+<div class="card">
+<h3>🧪 Pre-Medical</h3>
+<p>Intermediate • Medical Group</p>
+<div class="subjects">
+<a href="#notes">Biology</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Physics</a>
+</div>
+<a href="#notes" class="btn">Open Notes →</a>
+</div>
+
+<div class="card" id="nmdcat">
+<h3>🩺 NMDCAT</h3>
+<p>Medical Entry Test Preparation</p>
+<div class="subjects">
+<a href="#notes">Biology</a>
+<a href="#notes">Chemistry</a>
+<a href="#notes">Physics</a>
+<a href="#notes">English</a>
+</div>
+<a href="#notes" class="btn">Explore Preparation →</a>
+</div>
+
+</div>
+</section>
+
+<!-- NOTES -->
+<section class="section" id="notes">
+<div class="heading"><h2>📖 Study Notes</h2></div>
+
+<div class="resources searchable">
+
+<div class="resource">
+<div>
+<b>Physics 1st Year Complete Notes</b>
+<small>PDF • 1st Year</small>
+</div>
+<a class="download" href="pdf/physics-1st-year.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>Chemistry 2nd Year Notes</b>
+<small>PDF • 2nd Year</small>
+</div>
+<a class="download" href="pdf/chemistry-2nd-year.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>Biology 10th Class Notes</b>
+<small>PDF • Class 10</small>
+</div>
+<a class="download" href="pdf/biology-10th.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>NMDCAT English Complete Notes</b>
+<small>PDF • Entry Test</small>
+</div>
+<a class="download" href="pdf/nmdcat-english.pdf" download>⬇ Download</a>
+</div>
+
+</div>
+</section>
+
+<!-- GUESS PAPERS -->
+<section class="section" id="guess">
+<div class="heading"><h2>📝 Guess Papers</h2></div>
+<div class="resources searchable">
+
+<div class="resource">
+<div>
+<b>1st Year Guess Papers</b>
+<small>PDF • 2026</small>
+</div>
+<a class="download" href="pdf/1st-year-guess.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>2nd Year Guess Papers</b>
+<small>PDF • 2026</small>
+</div>
+<a class="download" href="pdf/2nd-year-guess.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>10th Class Guess Papers</b>
+<small>PDF • 2026</small>
+</div>
+<a class="download" href="pdf/10th-guess.pdf" download>⬇ Download</a>
+</div>
+
+</div>
+</section>
+
+<!-- PAST PAPERS -->
+<section class="section" id="past">
+<div class="heading"><h2>📄 Past Papers</h2></div>
+
+<div class="resources searchable">
+
+<div class="resource">
+<div>
+<b>9th Class Past Papers</b>
+<small>PDF • BBISE Quetta</small>
+</div>
+<a class="download" href="pdf/9th-past-papers.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>10th Class Past Papers</b>
+<small>PDF • BBISE Quetta</small>
+</div>
+<a class="download" href="pdf/10th-past-papers.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>1st Year Past Papers</b>
+<small>PDF • BBISE Quetta</small>
+</div>
+<a class="download" href="pdf/1st-year-past-papers.pdf" download>⬇ Download</a>
+</div>
+
+<div class="resource">
+<div>
+<b>2nd Year Past Papers</b>
+<small>PDF • BBISE Quetta</small>
+</div>
+<a class="download" href="pdf/2nd-year-past-papers.pdf" download>⬇ Download</a>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<div class="heading"><h2>About Us</h2></div>
+<div class="info">
+<h3>Hamayoun Kakar Notes</h3>
+<p>
+Hamayoun Kakar Notes is an educational platform designed
+to help students prepare for their examinations.
+Our goal is to provide free study material, notes,
+guess papers, MCQs and past papers.
+</p>
+<p style="margin-top:12px">
+<strong>Our Mission:</strong> Free and quality education for everyone.
+</p>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+<h2>Hamayoun Kakar <span style="color:#63c5ff">Notes</span></h2>
+<p>Free Education • Free Notes • Better Future</p>
+
+<div style="margin-top:15px">
+<a href="#home">Home</a>
+<a href="#classes">Classes</a>
+<a href="#notes">Notes</a>
+<a href="#guess">Guess Papers</a>
+<a href="#past">Past Papers</a>
+<a href="#about">About</a>
+</div>
+
+<p style="margin-top:20px">
+© 2026 Hamayoun Kakar Notes. All Rights Reserved.
+</p>
+<p>Made with ❤️ for Students of Pakistan</p>
+</footer>
+
+<!-- SEARCH SYSTEM -->
 <script>
-function searchCards(){
-let v=document.getElementById("search").value.toLowerCase();
-document.querySelectorAll("#classGrid .card").forEach(c=>{
-c.style.display=c.innerText.toLowerCase().includes(v)?"block":"none";
+function searchWebsite(){
+
+let value=document.getElementById("search")
+.value.toLowerCase().trim();
+
+let items=document.querySelectorAll(".searchable .resource, .searchable .card");
+let count=0;
+
+items.forEach(item=>{
+let match=item.innerText.toLowerCase().includes(value);
+
+item.classList.toggle("hidden",!match);
+
+if(match && value!=="") count++;
 });
+
+document.getElementById("result").innerText=
+value==="" ? "" :
+count+" matching results found.";
 }
+
+document.getElementById("search")
+.addEventListener("input",searchWebsite);
 </script>
+
 </body>
 </html>
