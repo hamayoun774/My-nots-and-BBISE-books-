@@ -3,83 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Educational website | Learn & Notes</title>
+<title>1st Year | Hamayoun Kakar</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#eef2f7;color:#222}
-.header{background:linear-gradient(rgba(4,20,55,.65),rgba(4,20,55,.75)),url('header.jpg') center/cover no-repeat;color:white;text-align:center;padding:35px 15px}
-.header img{width:160px;height:160px;object-fit:cover;border-radius:50%;border:4px solid transparent;background:linear-gradient(white,white) padding-box, linear-gradient(45deg,#25D366,#2878c7,#ffcc00) border-box;box-shadow:0 8px 25px rgba(0,0,0,.35);padding:3px}
-.header h1{font-size:28px;margin:12px 0 5px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
-.header p{font-size:14px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
-
-/* MIDDLE PROFESSIONAL DESIGN */
-#page1{padding:20px 12px}
-.card{background:linear-gradient(180deg,#ffffff,#f7f9ff);padding:22px;margin:16px auto;max-width:550px;border-radius:22px;box-shadow:0 10px 30px rgba(23,59,120,.12);border:1px solid #e6edff}
-.card h2{text-align:center;color:#173b78;margin-bottom:18px;font-size:22px}
-.card h2::after{content:"";display:block;width:60px;height:4px;background:linear-gradient(90deg,#25D366,#2878c7);margin:10px auto 0;border-radius:10px}
-input{width:100%;padding:14px;margin:8px 0;border:1.5px solid #dbe4ff;border-radius:12px;font-size:15px;background:#fbfcff;outline:none}
-input:focus{border-color:#2878c7;box-shadow:0 0 0 3px #2878c722}
-.btn{display:block;width:100%;padding:14px;border:0;border-radius:12px;font-size:16px;font-weight:bold;text-align:center;text-decoration:none;margin-top:10px;cursor:pointer}
-.btn-blue{background:linear-gradient(135deg,#173b78,#2878c7);color:white;box-shadow:0 6px 15px rgba(23,59,120,.3)}
-.btn-green{background:linear-gradient(135deg,#1eb856,#25D366);color:white;box-shadow:0 6px 15px rgba(37,211,102,.3)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid div{background:linear-gradient(135deg,#eaf1ff,#ffffff);padding:22px 8px;border-radius:16px;text-align:center;color:#173b78;font-weight:bold;border:1px solid #dce6ff;box-shadow:0 5px 15px rgba(0,0,0,.06)}
-.grid small{font-weight:normal;font-size:12px;color:#666}
-
-/* TUTOR - ROUND + FULL GUMAO */
-.tutor{overflow:hidden}
-.tutor-img-wrap{width:180px;height:180px;margin:0 auto;position:relative}
-.tutor-img-wrap::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(#25D366,#2878c7,#ffcc00,#25D366);animation:spin 4s linear infinite;z-index:0}
-@keyframes spin{to{transform:rotate(360deg)}}
-.tutor img{width:170px;height:170px;object-fit:cover;border-radius:50%;border:4px solid white;position:relative;z-index:1;margin:5px;animation:fullGumao 5s linear infinite;box-shadow:0 10px 25px rgba(0,0,0,.25)}
-@keyframes fullGumao{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.tutor h3{color:#d32f2f;text-align:center;margin:16px 0 8px;font-size:20px}
-.tutor p{text-align:center;line-height:1.7}
-.footer{background:#10294d;color:white;text-align:center;padding:20px 10px;font-size:13px;margin-top:20px}
+.header{background:linear-gradient(135deg,#10294d,#173b78,#2878c7);color:white;text-align:center;padding:35px 15px}
+.header h1{font-size:28px;margin-bottom:10px}
+.header p{font-size:14px}
+.nav{background:white;padding:15px;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;box-shadow:0 3px 12px #0001}
+.nav a{text-decoration:none;color:#173b78;font-weight:bold}
+.container{max-width:1000px;margin:auto;padding:20px 14px}
+.welcome{background:linear-gradient(120deg,#dceaff,#e4fff0);padding:25px;border-radius:18px;margin-bottom:22px}
+.welcome h2{color:#173b78;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:white;padding:20px 14px;border-radius:18px;box-shadow:0 7px 22px #173b7815;border:1px solid #e1e9f8;text-align:center}
+.card h3{color:#173b78;margin-bottom:9px}
+.card p{font-size:13px;color:#666;line-height:1.6;margin-bottom:13px}
+.btn{display:inline-block;background:linear-gradient(135deg,#173b78,#2878c7);color:white;padding:11px 18px;text-decoration:none;border-radius:10px;font-size:13px;font-weight:bold}
+.footer{background:#10294d;color:white;text-align:center;padding:22px 10px;margin-top:30px;font-size:13px;line-height:1.8}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
-<div class="header">
-<img src="profile.png" alt="Hamayoun Kakar">
-<h1>Educational website</h1>
-<p>BBISE Quetta | Free Notes | Past Papers | NMDCAT</p>
-</div>
-
-<div id="page1">
-<div class="card">
-<h2>Student Login</h2>
-<input type="text" id="userName" placeholder="Enter Your Name">
-<input type="text" id="userNumber" placeholder="Enter WhatsApp Number">
-<button class="btn btn-blue" onclick="doLogin()">Login to Access Notes</button>
-<p style="text-align:center;color:#777;font-size:12px;margin-top:12px">Welcome to Hamayoun Kakar Educational Website</p>
-</div>
-
-<div class="card">
-<h2>Our Classes</h2>
+<div class="header"><h1>1st Year Notes</h1><p>Hamayoun Kakar | BBISE Quetta</p></div>
+<div class="nav"><a href="index.html">Home</a><a href="notes.html">Study Notes</a><a href="firstyear.html">1st Year</a></div>
+<div class="container">
+<div class="welcome"><h2>1st Year - All Subjects 📚</h2><p>Physics, Chemistry, Biology, English, Urdu, Islamiat</p></div>
 <div class="grid">
-<div>1st Year<br><small>Notes + Past Papers</small></div>
-<div>2nd Year<br><small>Notes + Past Papers</small></div>
-<div>9th Class<br><small>Coming Soon</small></div>
-<div>10th Class<br><small>Coming Soon</small></div>
+<div class="card"><h3>📘 Physics</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
+<div class="card"><h3>🧪 Chemistry</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
+<div class="card"><h3>🧬 Biology</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
+<div class="card"><h3>📖 English</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
+<div class="card"><h3>📗 Urdu</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
+<div class="card"><h3>🕌 Islamiat</h3><p>Notes + Past Papers</p><a href="#" class="btn">Open</a></div>
 </div>
 </div>
-
-<div class="card tutor">
-<div class="tutor-img-wrap">
-<img src="tutor.png" alt="Home Tutor">
-</div>
-<h3>Home Tutor Available</h3>
-<p>Quality Home Tuition Available in Quetta.</p>
-<p><b>WhatsApp: 0333-0128530</b></p>
-<a href="https://wa.me/923330128530" class="btn btn-green">Contact on WhatsApp</a>
-<a href="https://whatsapp.com/channel/0029VbDY4kHHwXbAObdXbO28" target="_blank" class="btn btn-blue">Join WhatsApp Channel</a>
-</div>
-</div>
-
-<div class="footer">
-<p>© 2026 Hamayoun Kakar</p>
-<p>BBISE Quetta | Educational Website</p>
-<p>WhatsApp: 0333-0128530</p>
-</div>
+<div class="footer"><h3>Hamayoun Kakar</h3><p>100% Free Educational Resources</p><p>© 2026 All Rights Reserved</p></div>
 </body>
 </html>
